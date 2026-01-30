@@ -1,0 +1,1 @@
+This repository stores release artifacts for MultiPlatformPublisher.\n
